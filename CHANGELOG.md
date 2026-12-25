@@ -2,6 +2,7 @@
 
 ## 0.4.0 (26 December 2026)
 
+- Now on Mac too, for Apple Silicon and Intel.
 - Read PDFs in the app, highlight them and keep quotes with their page numbers.
 - Check a journal: publisher, peer review, fees, indexes and retraction notices, each with its source.
 - Reference check: finds wrong DOIs, details that differ, references that may not exist and retracted papers.
