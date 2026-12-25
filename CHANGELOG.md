@@ -1,10 +1,10 @@
 # What's new in Pandulipi
 
-## 0.3.4 (25 December 2026)
+## 0.3.5 (25 December 2026)
 
-- New logo.
+- New logo, in yellow by default.
 - Four looks in Settings: Yellow, Normal, Light and Dark. The app icon and shortcuts change to match.
-- A new icon for the Chrome extension.
+- A matching yellow icon for the Chrome extension.
 
 ## 0.3.3 (25 December 2026)
 
