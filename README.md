@@ -1,12 +1,10 @@
-<img src="icon.svg" width="72" alt="Pandulipi">
-
-# Pandulipi
+# <img src="logo.svg" width="260" alt="Pandulipi">
 
 An all-in-one Windows app for students and researchers. It finds published papers, guides each section and builds your reference list as you cite.
 
 **[Download for Windows](https://github.com/atikbinmasud/pandulipi/releases/latest/download/Pandulipi-Setup.exe)** (Windows 10 or 11, 64-bit)
 
-[Chrome extension](https://github.com/atikbinmasud/pandulipi/releases/latest/download/Pandulipi-Extension.zip) | [Website](https://pandulipi.figma.site)
+[Chrome extension](https://github.com/atikbinmasud/pandulipi/releases/latest/download/Pandulipi-Extension.zip) | [Website](https://pandulipi.figma.site) | [What's new](CHANGELOG.md)
 
 ## Install
 
