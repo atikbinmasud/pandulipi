@@ -1,0 +1,15 @@
+PANDULIPI LICENCE AGREEMENT
+
+Copyright (c) 2026 Atik Bin Masud Sarker. All rights reserved.
+
+1. You may install and use Pandulipi free of charge, for study, research and work, on any number of your own computers.
+
+2. Pandulipi is closed source. Except where the law allows it, or a licence listed in section 4 allows it for its own part, you may not copy, change, sell, rent or publish the app or its code, take the code apart to rebuild it, or present the app as your own. You may share the link to the official website, https://pandulipi.figma.site.
+
+3. Everything you write, save or export with Pandulipi belongs to you.
+
+4. Pandulipi contains open-source parts made by other people. Each part stays under its own licence. The list and the full licences are in THIRD-PARTY.txt, in the folder where Pandulipi is installed. Nothing in this agreement limits the rights those licences give you.
+
+5. Pandulipi is provided as it is, without any warranty. Check your citations, figures and exported files before you submit them, and keep copies of important work. As far as the law allows, the maker is not liable for loss that comes from using the app.
+
+Contact: atikbinmasud@gmail.com
