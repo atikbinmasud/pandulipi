@@ -1,5 +1,24 @@
 # What's new in Pandulipi
 
+## 1.2 (26 December 2026)
+
+- Formats for every university in Bangladesh and 65 departments: cover, front pages, chapters, margins and citation style.
+- Your own templates: choose the sections, front pages, cover, fonts and margins, edit them later and send them to others as a file.
+- Page numbers for theses: none on the cover, i, ii, iii in front, and the text starts at 1.
+- Typed reference lists: news, circulars, laws and reports are now read from the list itself, also without internet, and citations such as (Bangladesh Bank, 2026d; 2026e) and (bKash, n.d.) are linked.
+- Screening for systematic reviews, which fills in the PRISMA diagram.
+- Read a PDF beside your text, and quote from it with its citation and page number.
+- Search inside all your PDFs at once.
+- List of abbreviations, made from your text.
+- Survey helper: how many answers you need, the questionnaire, and tables from your answers.
+- Group work: send your copy as a file, and join it with a friend's.
+- Slides: a PowerPoint file made from your paper.
+- Deadline: a finishing day for each section.
+- Citations can stay live in Word for people who use Zotero.
+- Send feedback, a bug or a feature request from inside the app.
+- Importing thousands of references is about ten times faster.
+- Fixed: words split in narrow table columns, and a typed list of figures treated as captions.
+
 ## 1.1 (26 December 2026)
 
 - Writing tools like the ones in Word: fonts, colours, alignment, lists, line spacing, copy formatting, change case, and find and replace in the whole paper.
