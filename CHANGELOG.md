@@ -1,5 +1,18 @@
 # What's new in Pandulipi
 
+## 1.1 (26 December 2026)
+
+- Writing tools like the ones in Word: fonts, colours, alignment, lists, line spacing, copy formatting, change case, and find and replace in the whole paper.
+- Equations with a live preview, footnotes, links, symbols, page breaks, and table tools to merge, split and resize cells.
+- Figures, tables and equations renumber themselves with one click, and the text that mentions them follows.
+- Page setup, a preview of the real pages, and Save as PDF.
+- Open a paper you began in Word. Citations from Zotero, Mendeley and Word stay real, and citations typed by hand can be turned into real ones.
+- Copy the template of another paper, from a Word file or a PDF, and use it for a new paper.
+- Bring your supervisor's comments and suggested changes back from Word, and accept or refuse each one.
+- Rephrase with your own AI key: you accept or refuse every change, and an answer that changes a number or loses a citation is thrown away.
+- Read aloud, word counts for the selected text, and zoom.
+- Fixed: after an update, the desktop icon went back to yellow for people who chose another look.
+
 ## 1.0 (26 December 2026)
 
 - The first full version, for Windows and Mac.
