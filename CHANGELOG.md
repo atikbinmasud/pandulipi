@@ -1,5 +1,14 @@
 # What's new in Pandulipi
 
+## 1.3 (28 December 2026)
+
+- AI drafts can link a cited claim to the exact saved evidence note and page that supports it.
+- Connected-paper results can be shown together in a citation map; choose a node to find its paper in the list.
+- Browser capture can read structured Schema.org article details when publisher citation tags are missing.
+- Restoring a daily backup now stops safely if either the library or papers file is missing, invalid or damaged.
+- Windows updates use signed GitHub release metadata and verify the installer before opening it.
+- The Windows installer skips compression to trade a larger download for less decompression during setup.
+
 ## 1.2 (26 December 2026)
 
 - Formats for every university in Bangladesh and 65 departments: cover, front pages, chapters, margins and citation style.
