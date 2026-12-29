@@ -1,0 +1,67 @@
+name: Release files
+on: { push: { branches: [release-build] } }
+permissions: { contents: write }
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release view v1.5.0 --repo ${{ github.repository }} || gh release create v1.5.0 --draft --target main --title "Pandulipi 1.5" --notes-file notes.md --repo ${{ github.repository }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+  clean-windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install, open, update over 1.4, remove
+        shell: pwsh
+        run: |
+          cmd /c copy /b ((Get-ChildItem app/win.part* | Sort-Object Name | ForEach-Object { "app\" + $_.Name }) -join '+') new.exe
+          Invoke-WebRequest https://github.com/atikbinmasud/pandulipi/releases/download/v1.4.0/Pandulipi-Setup.exe -OutFile old.exe
+          $exe = "$env:LOCALAPPDATA\Programs\Pandulipi\Pandulipi.exe"
+          function Ping($want) { $p = Start-Process $exe -PassThru; $v = ''; for ($i = 0; $i -lt 40; $i++) { Start-Sleep 1; try { $v = (Invoke-RestMethod http://127.0.0.1:43127/ping).version; break } catch {} }; Get-Process Pandulipi | Stop-Process -Force; Start-Sleep 2; if ($v -ne $want) { throw "$v instead of $want" }; "OPENED $v" }
+          Start-Process .\old.exe /S -Wait; Ping 1.4.0
+          Start-Process .\new.exe /S -Wait; Ping 1.5.0
+          Start-Process "$env:LOCALAPPDATA\Programs\Pandulipi\Uninstall.exe" /S -Wait; Start-Sleep 8; if (Test-Path $exe) { throw 'not removed' }
+          Start-Process .\new.exe /S -Wait; Ping 1.5.0
+  test:
+    needs: draft
+    timeout-minutes: 25
+    strategy: { fail-fast: false, matrix: { include: [ { os: macos-15, arch: arm64 }, { os: macos-15-intel, arch: x64 } ] } }
+    runs-on: ${{ matrix.os }}
+    env: { ARCH: "${{ matrix.arch }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sw_vers; uname -m; cat app/$ARCH.part* | tar xJf - ; ls
+      - name: Sign
+        run: |
+          xattr -cr Pandulipi.app
+          codesign --force --deep --sign - Pandulipi.app
+          codesign --verify --deep --strict --verbose=2 Pandulipi.app
+      - name: Disk image
+        run: |
+          mkdir img out; cp -R Pandulipi.app img/; ln -s /Applications img/Applications
+          for i in 1 2 3; do hdiutil create -volname Pandulipi -srcfolder img -fs HFS+ -format UDRO out/Pandulipi-Mac-$ARCH.dmg && break; sleep 5; done
+          ls -l out; shasum -a 256 out/*.dmg
+          hdiutil attach out/Pandulipi-Mac-$ARCH.dmg -nobrowse
+          cp -R /Volumes/Pandulipi/Pandulipi.app /Applications/; hdiutil detach /Volumes/Pandulipi
+          codesign --verify --deep --strict /Applications/Pandulipi.app && echo INSTALLED COPY OK
+          lipo -archs /Applications/Pandulipi.app/Contents/MacOS/Pandulipi
+          spctl --assess -vv /Applications/Pandulipi.app || echo "Gatekeeper asks for Open Anyway, as expected without a paid certificate"
+      - run: npm i playwright-core@1.66.1 --no-save --silent && node mac.js
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "mac-${{ matrix.arch }}", path: "out\nshots", compression-level: 0 }
+      - name: Add the tested file to the draft
+        run: gh release upload v1.5.0 out/Pandulipi-Mac-$ARCH.dmg --clobber --repo ${{ github.repository }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+  windows:
+    needs: [draft, clean-windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat app/win.part* > Pandulipi-Setup.exe
+          want=$(node -p "JSON.parse(require('./app/version.json').data).sha256"); echo "$want  Pandulipi-Setup.exe" | sha256sum -c
+          gh release upload v1.5.0 Pandulipi-Setup.exe app/Pandulipi-Extension.zip app/version.json --clobber --repo ${{ github.repository }}
+        env: { GH_TOKEN: "${{ github.token }}" }
