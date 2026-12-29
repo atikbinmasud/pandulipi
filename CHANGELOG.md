@@ -1,5 +1,30 @@
 # What's new in Pandulipi
 
+## 1.4 (30 December 2026)
+
+- Automatic backup: choose a folder or USB drive once, and your papers, sources and every PDF are copied there. No size limit, and it tells you when the drive is missing.
+- Check references: paste any list, or open a Word file or PDF, and see which references are real, wrong, retracted or not found.
+- Read scanned PDFs in Bangla and English, on your own computer. Then select, search and quote the text.
+- Change many sources at once: tags, details, papers or delete, with undo.
+- Alerts, if you turn them on: once a week, hear which saved papers were retracted, corrected or newly cited.
+- Ready to hand in: a last check of the whole paper, with the similarity limit of some universities and where it was read.
+- Systematic reviews: screen with a second person, compare your decisions, and judge the quality of each study.
+- University formats now work for any university in the world: type its name and choose the paper size and spacing. The list for Bangladesh is still there.
+- Typed citations are linked more often: names with initials, two papers by one author in a year, and works without an author.
+- Easier to use: icons in the menu, progress for each paper on the first page, and the tools of a paper in groups that you can fold.
+- Daily backups now keep real copies of your PDFs, so going back to an earlier day also brings back a PDF you deleted.
+- A backup file now also holds your templates, word goal, journal facts and citation style languages, and has no size limit.
+- Smoother typing: the cursor glides, new letters fade in, and small slips are corrected while you write. You can turn each part off.
+- More writing tools: paragraph settings, small capitals, a third heading level, kinds of list numbers, and quick text with F3.
+- More table tools: sort, add totals, lines around every cell, and turning text into a table or back.
+- Crop and turn a picture inside the paper.
+- For long papers: lists of tables and figures, sideways pages for wide tables, endnotes, and breaking long words at the end of a line.
+- See what changed since an earlier version, count sentences and reading ease, and jump to any heading, table or footnote.
+- Fixed: after closing a box, the page sometimes ignored typing until you clicked somewhere else.
+- Fixed: if the library or papers file and its spare copy were both damaged, the app opened empty without a word.
+- Fixed: a damaged file could be saved as the backup of the day.
+- Fixed: joining duplicate sources broke the link between a citation and its evidence note.
+
 ## 1.3 (28 December 2026)
 
 - AI drafts can link a cited claim to the exact saved evidence note and page that supports it.
