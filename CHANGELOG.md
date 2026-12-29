@@ -1,5 +1,15 @@
 # What's new in Pandulipi
 
+## 1.5 (30 December 2026)
+
+- Test the topic now argues back: five critics read your answers and question your idea before a real reviewer does. It works without AI.
+- Look for papers that are too close: finds published papers that ask almost the same thing, and asks what you add.
+- Answer each question, mark it as settled, and copy everything for your supervisor. If AI is on, it can add questions about your exact plan and say if an answer is enough.
+- Scanned pages in Bangla are read better: unclear words no longer turn into English letters.
+- Fixed: opening a very large backup file on a computer that already has those PDFs could close the app.
+- Opening a backup now checks first that there is enough space.
+- Chrome extension: papers on arXiv now keep their DOI.
+
 ## 1.4 (30 December 2026)
 
 - Automatic backup: choose a folder or USB drive once, and your papers, sources and every PDF are copied there. No size limit, and it tells you when the drive is missing.
